@@ -18,6 +18,9 @@ export PATH="$PATH:/Applications/Docker.app/Contents/Resources/bin/"
 
 export PATH="/opt/homebrew/opt/postgresql@17/bin:$PATH"
 
+# for firefox custom plugins
+[[ -f ~/.secrets.zsh ]] && source ~/.secrets.zsh
+
 ## Binds option left-arrow and option right-arrow to jump words
 bindkey ";3C" forward-word
 bindkey ";3D" backward-word

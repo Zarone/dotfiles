@@ -17,10 +17,16 @@ decorations = "None"
 
 [font]
 
-normal.family = "MesloLGS NF"
-italic.family = "MesloLGS NF"
-bold.family = "MesloLGS NF"
-bold_italic.family = "MesloLGS NF"
+#normal.family = "MesloLGS NF"
+#italic.family = "MesloLGS NF"
+#bold.family = "MesloLGS NF"
+#bold_italic.family = "MesloLGS NF"
+#normal.style = "Regular"
+
+normal.family = "Lilex Nerd Font"
+italic.family = "Lilex Nerd Font"
+bold.family = "Lilex Nerd Font"
+bold_italic.family = "Lilex Nerd Font"
 normal.style = "Regular"
 
 size = 15.0
